@@ -18,6 +18,8 @@ ENV TYPST_FONT_PATHS=/fonts
 ENV PYTHONUNBUFFERED=1
 RUN mkdir -p /fonts /templates /app
 
+COPY templates/ /templates/
+COPY fonts/ /fonts/
 COPY app.py /app/app.py
 
 WORKDIR /app
